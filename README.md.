@@ -1,0 +1,43 @@
+# Cancer Gene Expression Analysis
+
+## 1. Introduction
+Gene expression analysis helps us understand
+how genes behave in normal and cancer tissues.
+
+Cancer development is associated with changes
+in the expression and regulation of several genes.
+
+Bioinformatics allows researchers to analyse
+large biological datasets to identify these changes.
+
+## 2. Research Question
+Which genes show different expression levels
+between normal and cancer tissues?
+
+## 3. Objectives
+1. Collect gene expression datasets.
+2. Understand biological data formats.
+3. Perform data preprocessing.
+4. Identify differentially expressed genes.
+5. Visualize gene expression patterns.
+6. Interpret biological pathways.
+
+## 4. Databases
+- NCBI
+- Gene Expression Omnibus (GEO)
+- Ensembl
+
+## 5. Computational Tools
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+## 6. Expected Outcome
+Identification of genes showing altered
+expression in cancer compared with normal tissue.
+
+## 7. Project Status
+Initial project setup.
